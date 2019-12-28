@@ -5,4 +5,5 @@ Welcome to the Endless Sky Generators wiki! Here you can find information on nea
 ## Pages:
 - Features
 - File Structure
+- Config Format
 - Quick Start
