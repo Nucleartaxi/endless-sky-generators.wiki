@@ -25,7 +25,7 @@ The `config/ship config/` folder contains config files needed for the ship gener
 The `config/galaxy config/` folder contains config files needed for the galaxy generator. These config files work the same way as the ones in outfit config.
 
 ## Description Config
-The `config/description config/` folder contains both `descriptions` and `words` which are used for generating planet descriptions for galaxies.
+The `config/description config/` folder contains both `description` and `word` files which are used for generating planet descriptions for the galaxy generator.
 
 - The `config/description config/descriptions` folder contains the `description` files referenced in a `galaxy config`.
 - The `config/description config/words` folder contains the `words` used in a `description`.
