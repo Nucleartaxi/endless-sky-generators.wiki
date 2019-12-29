@@ -48,4 +48,8 @@ These settings within a galaxy config change how systems are placed.
 - `hyperlane_max_distance` - `int` Maximum distance between systems a hyperlane will generate.
 
 ## System Levels
-System levels are a way to cover a broad range of properties from a single number. System levels range from 1 (lowest) to 5 (highest). Each system is assigned a system level, and then assigned other properties based on its system level. 
+System levels are a way to cover a broad range of properties from a single number. System levels range from 1 (lowest) to 5 (highest). Each system is assigned a system level, and then assigned other properties (such as commodities) based on its system level. 
+- `system_level_debug` - `bool` Adds a system's level to its name so you can see its level in the galaxy map. For example, the `Sol` system at level 5 would look like `Sol [5]`. This is very useful to see which systems have what level. Once you are happy with how the system levels are distributed, you should set this to false and regenerate your galaxy so you have the names without the numbers in (ex. so you have `Sol` instead of `Sol [5]`).
+
+## Characteristics
+Contains other misc properties such as which names to use and the galaxy's government.
