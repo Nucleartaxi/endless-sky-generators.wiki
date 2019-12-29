@@ -27,10 +27,24 @@ This list shows the types of inputs a property may accept.
 - `int` means it accepts an integer (a whole number), for example `12` or `257`. Some numbers are rounded in the generator before they are outputted. If this happens, it will be specified in the comment. 
 - `dec` means it accepts a decimal number, for example `.2` or `1.5`. If the input only accepts values in a specific range, this will be specified in the comment. 
 - `string` means it accepts a string (text). If the input accepts a string, the comment will tell you if it requires specific strings as inputs. For example, `system_level_generation_type` only accepts the strings `random` and `radial`.
+- `bool` means it accepts a boolean value (`true` or `false`).
 
 # Properties in Galaxy Configs
 This section will describe all of the properties in a galaxy config, how they work, and how to use them. 
 
 ## System Placement
 These settings within a galaxy config change how systems are placed.
-- `galaxy_seed` - `int` changes which seed this galaxy config uses for generation.
+- `galaxy_seed` - `int` Changes which seed this galaxy config uses for generation. Changing the seed will generate a different galaxy.
+- `galaxy_systems` - `int` or `auto` The initial number of systems randomly generated in the galaxy. After this number of systems are generated, systems that are closer together than `system_delete_distance` are deleted. This means that your total number of systems will be less than this number. You can also type `auto` to automatically choose the number of systems based on your galaxy's area.
+- `system_delete_distance` - `int` Delete any systems this close together. Using lower values will make the galaxy denser, and using higher values will make the galaxy less dense. If this number is too high, jump drive travel may be impossible. Values around `50` usually give you a good vanilla-like distribution.
+
+- `galaxy_is_circle` - `bool` Should the galaxy be generated in a circle or a square. `true` generates the galaxy in a circle, and `false` generates the galaxy in a square.
+- `galaxy_center_x` - `int` x-coordinate of the center of the galaxy
+- `galaxy_center_y` - `int` y-coordinate of the center of the galaxy
+- `galaxy_radius_x` - `int` Radius of the galaxy from the center in the x-direction. The total length (diameter) of the galaxy will be twice this amount.
+- `galaxy_radius_y` - `int` Radius of the galaxy from the center in the y-direction. The total length (diameter) of the galaxy will be twice this amount.
+
+- `hyperlane_min_distance` - `int` Minimum distance between 2 systems for a hyperlane to generate. It is recommended to have the min equal to the system delete distance.
+- `hyperlane_max_distance` - `int` Maximum distance between systems a hyperlane will generate.
+
+## System Levels
