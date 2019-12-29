@@ -1,5 +1,5 @@
 # About
-This page describes the files in each folder, what you can name them, an what they do. For more information on config file format, see the wiki page for each generator.
+This page describes the files in each folder, what you can name them, and what they do. For more information on config file format, see the wiki page for each generator.
 
 # Config
 All config files needed for the generators are located in sub-folders of the `config/` folder. See each heading below for more details.
