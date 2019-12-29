@@ -25,13 +25,11 @@ galaxy_seed - changes which seed this galaxy config uses for generation
 ### Types of Inputs
 This list shows the types of inputs a property may accept.
 - `int` means it accepts an integer (a whole number), for example `12` or `257`. Some numbers are rounded in the generator before they are outputted. If this happens, it will be specified in the comment. 
-- `dec` means it accepts a decimal number, for example `.2` or `1.5`. If the input only accepts values in a specific range, this will be specified in the comment. For example, 
+- `dec` means it accepts a decimal number, for example `.2` or `1.5`. If the input only accepts values in a specific range, this will be specified in the comment. 
 - `string` means it accepts a string (text). If the input accepts a string, the comment will tell you if it requires specific strings as inputs. For example, `system_level_generation_type` only accepts the strings `random` and `radial`.
 
 # Properties in Galaxy Configs
-This section will describe all of the properties in a galaxy config and how to use them. Also see the list below for the types of inputs each property accepts.
-
-
+This section will describe all of the properties in a galaxy config, how they work, and how to use them. 
 
 ## System Placement
 These settings within a galaxy config change how systems are placed.
