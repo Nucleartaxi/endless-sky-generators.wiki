@@ -48,3 +48,4 @@ These settings within a galaxy config change how systems are placed.
 - `hyperlane_max_distance` - `int` Maximum distance between systems a hyperlane will generate.
 
 ## System Levels
+System levels are a way to cover a broad range of properties from a single number. System levels range from 1 (lowest) to 5 (highest). Each system is assigned a system level, and then assigned other properties based on its system level. 
