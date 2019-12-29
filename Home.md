@@ -8,5 +8,5 @@ Welcome to the Endless Sky Generators wiki! Here you can find information on nea
 - Quick Start
 - Outfit Generator
 - Ship Generator
-- [Galaxy Generator](galaxy-generator)
+- [Galaxy Generator](Galaxy-Generator)
 - Examples on how to do common things
