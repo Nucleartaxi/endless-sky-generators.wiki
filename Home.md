@@ -4,7 +4,7 @@ Welcome to the Endless Sky Generators wiki! Here you can find information on nea
 
 ## Pages:
 - Features
-- File Structure
+- [File Structure](File-Structure)
 - Quick Start
 - Outfit Generator
 - Ship Generator
