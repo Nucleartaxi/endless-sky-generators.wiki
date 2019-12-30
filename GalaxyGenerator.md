@@ -105,19 +105,20 @@ Vast oceans cover the surface of this planet.
 When this description file is used, one of these 3 lines will be selected at random to use as the planet's description. The next section will cover how to get more variety out of these 3 simple descriptions.
 
 ## Words
-A `word` is some text enclosed by `<` `>` in a description or word that gets replaced with some other text at random from its word file. `word` files are located in `config/description config/words/`. The best way to understand how they work is to go through an example.
+A `word` is some text enclosed by `<` `>` in a description or word that gets replaced with some other text at random from its word file. `word` files are located in `config/description config/words/`. The best way to understand how they work is to go through some example.
 
+### Example 1 - Single word
 We will continue with the description example used above, but focus on the first description.
 ```
 The hot desert that spans most of the planet has rolling sand dunes.
 ```
-Say we want to add more variance and descriptiveness to the temperature in this description. We will change `hot` to `<hot>` and then add a text file named `temperature` to `config/description config/words/`. 
+Say we want to add more variance and descriptiveness to the temperature in this description. We will change `hot` to `<hot>` and then add a text file named `hot.txt` to `config/description config/words/`. 
 
 Our description now looks like this:
 
 `The <hot> desert that spans most of the planet has rolling sand dunes.`
 
-In our new file (`config/description config/words/hot.txt`), let's add some more descriptive synonyms for hot.
+In our new file (`config/description config/words/hot.txt`), let's add some more descriptive synonyms.
 
 Our word file `hot.txt` looks like this:
 ```
@@ -138,6 +139,9 @@ The boiling desert that spans most of the planet has rolling sand dunes.
 The searing desert that spans most of the planet has rolling sand dunes.
 ```
 
+### Example 2 - multiple words
+
+### Example 3 - words within words
 
 ## Word Properties
 # Planet Config
