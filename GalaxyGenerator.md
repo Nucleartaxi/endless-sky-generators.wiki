@@ -49,10 +49,26 @@ These settings within a galaxy config change how systems are placed.
 
 ## System Levels
 System levels are a way to assign a broad range of properties from a single number. System levels range from 1 (lowest) to 5 (highest). Each system is assigned a system level, and then assigned other properties (such as commodities) based on its system level. 
-- `system_level_debug` - `bool` Adds a system's level to its system name so you can see its level in the galaxy map. For example, if the `Sol` system is level 5, it would look like `Sol [5]` with this set to `true`. This is very useful to see which what level a system is. Once you are happy with how the system levels are distributed, you should set this to `false` and regenerate your galaxy so you have the names without the numbers in (ex. so you have `Sol` instead of `Sol [5]` at the end).
+
+### System Level Generation Types
+There are 2 ways system levels can be assigned to systems: `random` and `radial`. `radial` is recommended because it allows smooth transitions between developed and less developed areas of the galaxy.
+- `random` randomly assigns each system a system level. This means you could end up with a level 1 system right next to a level 5 system. 
+- `radial` assigns system levels to systems based on proximity to level 5 points on the map. This means system levels will be assigned in a smooth gradient. Level 5 systems would be closest to the center, while level 1 systems would be farthest away.
+
+### System Level Properties
 
 - `system_level_generation_type` - `string`: `random` or `radial` Decides how system levels are assigned to systems. Only accepts strings `random` or `radial`.
-  - `random` randomly assigns each system a system level. This means you can have a level 1 system right next to a level 5 system. 
-  - `radial` assigns system levels to systems based on proximity to specific points on the map. This means system levels will be assigned in a smooth gradient. Level 5 systems would be closest to the center, while level 1 systems would be farthest away.
+- `system_level_debug` - `bool` Adds a system's level to its system name so you can see its level in the galaxy map. For example, if the `Sol` system is level 5, it would look like `Sol [5]` with this set to `true`. This is very useful to see which what level a system is. Once you are happy with how the system levels are distributed, you should set this to `false` and regenerate your galaxy so you have the names without the numbers in (ex. so you have `Sol` instead of `Sol [5]` at the end).
+
+- `num_points_level_5` - `int` number of level 5 points to be used by the `radial` system level generation type. Only used if system level generation type is `radial`.
+- `min_radius_from_center_level_5` - `int` minimum radius from the center of the galaxy that a level 5 point can generate. Only used if system level generation type is `radial`.
+- `max_radius_from_center_level_5` - `int` maximum radius from the center of the galaxy that a level 5 point can generate. Only used if system level generation type is `radial`.
+- `effect_radius_level_5` - `int` radius of effect of level 5 points (basically area of effect of the gradient from a level 5 point). Systems closest to the center will have the highest level while systems farthest will have the lowest. Systems completely outside this radius will automatically have the lowest level (1). Only used if system level generation type is `radial`.
+
+
+
+
+
+
 ## Characteristics
 Contains other misc properties such as which names to use and the galaxy's government.
