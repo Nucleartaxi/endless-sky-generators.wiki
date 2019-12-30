@@ -37,13 +37,11 @@ These settings within a galaxy config change how systems are placed.
 - `galaxy_seed` - `int` Changes which seed this galaxy config uses for generation. Changing the seed will generate a different galaxy.
 - `galaxy_systems` - `int` or `auto` The initial number of systems randomly generated in the galaxy. After this number of systems are generated, systems that are closer together than `system_delete_distance` are deleted. This means that your total number of systems will be less than this number. You can also type `auto` to automatically choose the number of systems based on your galaxy's area.
 - `system_delete_distance` - `int` Delete any systems this close together. Using lower values will make the galaxy denser, and using higher values will make the galaxy less dense. If this number is too high, jump drive travel may be impossible. Values around `50` usually give you a good vanilla-like distribution.
-
 - `galaxy_is_circle` - `bool` Should the galaxy be generated in a circle or a square. `true` generates the galaxy in a circle, and `false` generates the galaxy in a square.
 - `galaxy_center_x` - `int` x-coordinate of the center of the galaxy
 - `galaxy_center_y` - `int` y-coordinate of the center of the galaxy
 - `galaxy_radius_x` - `int` Radius of the galaxy from the center in the x-direction. The total length (diameter) of the galaxy will be twice this amount.
 - `galaxy_radius_y` - `int` Radius of the galaxy from the center in the y-direction. The total length (diameter) of the galaxy will be twice this amount.
-
 - `hyperlane_min_distance` - `int` Minimum distance between 2 systems for a hyperlane to generate. It is recommended to have this equal to the `system_delete_distance`.
 - `hyperlane_max_distance` - `int` Maximum distance between systems a hyperlane will generate. Values around `100` usually give you a good vanilla-like distribution.
 
@@ -66,20 +64,12 @@ All properties related to system levels.
 - `max_radius_from_center_level_5` - `int` maximum radius from the center of the galaxy that a level 5 point can generate. Only used if system level generation type is `radial`.
 - `effect_radius_level_5` - `int` radius of effect of level 5 points (basically area of effect of the gradient from a level 5 point). Systems closest to the center will have the highest level while systems farthest will have the lowest. Systems completely outside this radius will automatically have the lowest level (1). Only used if system level generation type is `radial`.
 ###
-- `level_1_description` - `string` name of text file in `config/description config/descriptions` to use for planet descriptions in level 1 systems.
-- `level_2_description` - `string` name of text file in `config/description config/descriptions` to use for planet descriptions in level 2 systems.
-- `level_3_description` - `string` name of text file in `config/description config/descriptions` to use for planet descriptions in level 3 systems.
-- `level_4_description` - `string` name of text file in `config/description config/descriptions` to use for planet descriptions in level 4 systems.
-- `level_5_description` - `string` name of text file in `config/description config/descriptions` to use for planet descriptions in level 5 systems.
-
-- `level_1_spaceport` - `string` name of text file in `config/description config/descriptions` to use for spaceport descriptions in level 1 systems.
-- `level_2_spaceport` - `string` name of text file in `config/description config/descriptions` to use for spaceport descriptions in level 2 systems.
-- `level_3_spaceport` - `string` name of text file in `config/description config/descriptions` to use for spaceport descriptions in level 3 systems.
-- `level_4_spaceport` - `string` name of text file in `config/description config/descriptions` to use for spaceport descriptions in level 4 systems.
-- `level_5_spaceport` - `string` name of text file in `config/description config/descriptions` to use for spaceport descriptions in level 5 systems.
-
-
-
+- `level_x_description` - `string` name of text file in `config/description config/descriptions/` to use for planet descriptions in level x systems. There are 5 of these, 1 for each system level.
+- `level_x_spaceport` - `string` name of text file in `config/description config/descriptions/` to use for spaceport descriptions in level x systems. There are 5 of these, 1 for each system level.
+- `level_x_fleets` - `string`: `fleets file, min, max` Fleets to use for level x systems. There are 5 of these, 1 for each system level.
+  - `fleets file` is the name of a text file in `config/planet config/fleets/`.
+  - `min` is the minimum number of fleets to select from this file.
+  - `max` is the maximum number of fleets to select from this file.
 
 
 
