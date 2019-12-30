@@ -88,7 +88,9 @@ Contains other misc properties such as which names to use and the galaxy's gover
 
 
 # Descriptions
-
+## Descriptions
+## Words
+## Word Properties
 # Planet Config
 ## Commodities
 ## Planet Sprites Config
