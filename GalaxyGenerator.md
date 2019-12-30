@@ -64,9 +64,9 @@ All properties related to system levels.
 - `max_radius_from_center_level_5` - `int` maximum radius from the center of the galaxy that a level 5 point can generate. Only used if system level generation type is `radial`.
 - `effect_radius_level_5` - `int` radius of effect of level 5 points (basically area of effect of the gradient from a level 5 point). Systems closest to the center will have the highest level while systems farthest will have the lowest. Systems completely outside this radius will automatically have the lowest level (1). Only used if system level generation type is `radial`.
 ###
-- `level_x_description` - `string` name of text file in `config/description config/descriptions/` to use for planet descriptions in level x systems. There are 5 of these, 1 for each system level.
-- `level_x_spaceport` - `string` name of text file in `config/description config/descriptions/` to use for spaceport descriptions in level x systems. There are 5 of these, 1 for each system level.
-- `level_x_fleets` - `string`: `fleets file, min, max` Fleets to use for level x systems. There are 5 of these, 1 for each system level.
+- `level_x_description` - `string` name of text file in `config/description config/descriptions/` to use for planet descriptions in level x systems. `x` refers to a system level (5 in total)
+- `level_x_spaceport` - `string` name of text file in `config/description config/descriptions/` to use for spaceport descriptions in level x systems. `x` refers to a system level (5 in total)
+- `level_x_fleets` - `string`: `fleets file, min, max` Fleets to use for level x systems. `x` refers to a system level (5 in total)
   - `fleets file` is the name of a text file in `config/planet config/fleets/`.
   - `min` is the minimum number of fleets to select from this file.
   - `max` is the maximum number of fleets to select from this file.
@@ -88,8 +88,57 @@ Contains other misc properties such as which names to use and the galaxy's gover
 
 
 # Descriptions
+The galaxy generator has a highly customizable planet description generator. When properly used, you could theoretically create hundreds or thousands of unique planet and spaceport descriptions for your planets. There are 2 main components to the planet description generator: `descriptions` and `words`.
 ## Descriptions
+A description is a text file located in `config/description config/descriptions/`. The description file can be named anything you like, but try to name it something descriptive so you know what it is for. 
+
+You can also have different planet descriptions for different system levels. To do this, enter the name of the desired description file for `level_x_description` in your galaxy config (x being the system level).
+
+When the generator chooses a description file based on system level, it selects a random line from the description file to use as the description.
+
+For example:
+```
+The hot desert that spans most of the planet has rolling sand dunes.
+This frozen world has a thin atmosphere and a low population.
+Vast oceans cover the surface of this planet.
+```
+When this description file is used, one of these 3 lines will be selected at random to use as the planet's description. The next section will cover how to get more variety out of these 3 simple descriptions.
+
 ## Words
+A `word` is some text enclosed by `<` `>` in a description or word that gets replaced with some other text at random from its word file. `word` files are located in `config/description config/words/`. The best way to understand how they work is to go through an example.
+
+We will continue with the description example used above, but focus on the first description.
+```
+The hot desert that spans most of the planet has rolling sand dunes.
+```
+Say we want to add more variance and descriptiveness to the temperature in this description. We will change `hot` to `<hot>` and then add a text file named `temperature` to `config/description config/words/`. 
+
+Our description now looks like this:
+
+`The <hot> desert that spans most of the planet has rolling sand dunes.`
+
+In our new file (`config/description config/words/hot.txt`), let's add some more descriptive synonyms for hot.
+
+Our word file `hot.txt` looks like this:
+```
+warm
+hot
+scorched
+boiling
+searing
+```
+Whenever the generator sees the word `<hot>` in a description or word, it will replace it with a random line from `hot.txt`.
+
+Now we have 5 different possibilities for the first description:
+```
+The warm desert that spans most of the planet has rolling sand dunes.
+The hot desert that spans most of the planet has rolling sand dunes.
+The scorched desert that spans most of the planet has rolling sand dunes.
+The boiling desert that spans most of the planet has rolling sand dunes.
+The searing desert that spans most of the planet has rolling sand dunes.
+```
+
+
 ## Word Properties
 # Planet Config
 ## Commodities
