@@ -14,7 +14,7 @@ In other words, the first line is the name of the property, and the next line is
 galaxy_seed
 123
 ```
-The galaxy seed for this galaxy config would be 123.
+The galaxy seed for this galaxy config would be `123`.
 
 Additional text after the property name (ex. galaxy_seed) is ignored, so sometimes there are helpful comments. This config would function identically to the example above:
 ```
@@ -44,8 +44,8 @@ These settings within a galaxy config change how systems are placed.
 - `galaxy_radius_x` - `int` Radius of the galaxy from the center in the x-direction. The total length (diameter) of the galaxy will be twice this amount.
 - `galaxy_radius_y` - `int` Radius of the galaxy from the center in the y-direction. The total length (diameter) of the galaxy will be twice this amount.
 
-- `hyperlane_min_distance` - `int` Minimum distance between 2 systems for a hyperlane to generate. It is recommended to have the min equal to the system delete distance.
-- `hyperlane_max_distance` - `int` Maximum distance between systems a hyperlane will generate.
+- `hyperlane_min_distance` - `int` Minimum distance between 2 systems for a hyperlane to generate. It is recommended to have this equal to the `system_delete_distance`.
+- `hyperlane_max_distance` - `int` Maximum distance between systems a hyperlane will generate. Values around `100` usually give you a good vanilla-like distribution.
 
 ## System Levels
 System levels are a way to cover a broad range of properties from a single number. System levels range from 1 (lowest) to 5 (highest). Each system is assigned a system level, and then assigned other properties (such as commodities) based on its system level. 
