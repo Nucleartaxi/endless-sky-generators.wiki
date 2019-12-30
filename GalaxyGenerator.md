@@ -71,6 +71,13 @@ All properties related to system levels.
   - `min` is the minimum number of fleets to select from this file.
   - `max` is the maximum number of fleets to select from this file.
 
+Fleets example:
+```
+level_3_fleets
+medium fleets, 2, 4
+```
+This means that level 3 systems will get a random number of fleets between 2 and 4 from the `medium fleets` file.
+
 
 
 
