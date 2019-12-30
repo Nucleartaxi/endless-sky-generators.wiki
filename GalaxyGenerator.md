@@ -48,9 +48,11 @@ These settings within a galaxy config change how systems are placed.
 - `hyperlane_max_distance` - `int` Maximum distance between systems a hyperlane will generate. Values around `100` usually give you a good vanilla-like distribution.
 
 ## System Levels
-System levels are a way to cover a broad range of properties from a single number. System levels range from 1 (lowest) to 5 (highest). Each system is assigned a system level, and then assigned other properties (such as commodities) based on its system level. 
-- `system_level_debug` - `bool` Adds a system's level to its system name so you can see its level in the galaxy map. For example, the `Sol` system at level 5 would look like `Sol [5]`. This is very useful to see which systems have what level. Once you are happy with how the system levels are distributed, you should set this to false and regenerate your galaxy so you have the names without the numbers in (ex. so you have `Sol` instead of `Sol [5]` at the end).
-- `
+System levels are a way to assign a broad range of properties from a single number. System levels range from 1 (lowest) to 5 (highest). Each system is assigned a system level, and then assigned other properties (such as commodities) based on its system level. 
+- `system_level_debug` - `bool` Adds a system's level to its system name so you can see its level in the galaxy map. For example, if the `Sol` system is level 5, it would look like `Sol [5]` with this set to `true`. This is very useful to see which what level a system is. Once you are happy with how the system levels are distributed, you should set this to `false` and regenerate your galaxy so you have the names without the numbers in (ex. so you have `Sol` instead of `Sol [5]` at the end).
 
+- `system_level_generation_type` - `string`: `random` or `radial` Decides how system levels are assigned to systems. Only accepts strings `random` or `radial`.
+  - `random` randomly assigns each system a system level. This means you can have a level 1 system right next to a level 5 system. 
+  - `radial` assigns system levels to systems based on proximity to specific points on the map. This means system levels will be assigned in a smooth gradient. Level 5 systems would be closest to the center, while level 1 systems would be farthest away.
 ## Characteristics
 Contains other misc properties such as which names to use and the galaxy's government.
