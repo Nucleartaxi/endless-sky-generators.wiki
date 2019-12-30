@@ -80,6 +80,9 @@ This means that level 3 systems will get a random number of fleets between 2 and
 
 
 
-
 ## Characteristics
 Contains other misc properties such as which names to use and the galaxy's government.
+- `system_namelist_file` - `string` Name of text file in the `names/` folder to use for star names for this galaxy.
+- `planet_name_list` - `string` Name of text file in the `names/` folder to use for planet names for this galaxy.
+- `galaxy_government` - `string` Name of government to use for systems in this galaxy
+- `planet_sprites_config_file` - name of config file in `config/planet config/planet sprites config/`. This config file controls where planets spawn in a system in relation to its habitable zone. See its page for more details.
