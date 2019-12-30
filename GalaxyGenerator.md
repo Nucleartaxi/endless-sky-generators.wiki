@@ -79,7 +79,7 @@ medium fleets, 2, 4
 This means that level 3 systems will get a random number of fleets between 2 and 4 from the `medium fleets` file.
 
 
-## Characteristics
+## Misc Properties
 Contains other misc properties such as which names to use and the galaxy's government.
 - `system_namelist_file` - `string` Name of text file in the `names/` folder to use for star names for this galaxy.
 - `planet_name_list` - `string` Name of text file in the `names/` folder to use for planet names for this galaxy.
