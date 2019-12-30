@@ -9,7 +9,7 @@ Configs look something like this:
 name_of_property
 value
 ```
-In other words, the first line is the name of the property, and the value is either a string or a number (depending on the property). For example:
+In other words, the first line is the name of the property, and the next line is a value: usually a string or a number (depending on the property). For example:
 ```
 galaxy_seed
 123
