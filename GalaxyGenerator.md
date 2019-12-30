@@ -105,7 +105,7 @@ Vast oceans cover the surface of this planet.
 When this description file is used, one of these 3 lines will be selected at random to use as the planet's description. The next section will cover how to get more variety out of these 3 simple descriptions.
 
 ## Words
-A `word` is some text enclosed by `<` `>` in a description or word that gets replaced with some other text at random from its word file. `word` files are located in `config/description config/words/`. The best way to understand how they work is to go through some example.
+A `word` is some text enclosed by `<` `>` in a description or word that gets replaced with some other text at random from its word file. `word` files are located in `config/description config/words/`. The best way to understand how they work is to go through some examples.
 
 ### Example 1 - Single word
 We will continue with the description example used above, but focus on the first description.
@@ -115,8 +115,9 @@ The hot desert that spans most of the planet has rolling sand dunes.
 Say we want to add more variance and descriptiveness to the temperature in this description. We will change `hot` to `<hot>` and then add a text file named `hot.txt` to `config/description config/words/`. 
 
 Our description now looks like this:
-
-`The <hot> desert that spans most of the planet has rolling sand dunes.`
+```
+The <hot> desert that spans most of the planet has rolling sand dunes.
+```
 
 In our new file (`config/description config/words/hot.txt`), let's add some more descriptive synonyms.
 
@@ -140,8 +141,63 @@ The searing desert that spans most of the planet has rolling sand dunes.
 ```
 
 ### Example 2 - multiple words
+You can have as many words as you want in a description or word. For example, let's add some change to the height of the sand dunes.
+
+Here we have a new word file called `height.txt`
+```
+rolling
+towering
+tall
+giant
+large
+low
+short
+little
+```
+Next we replace `rolling` with `<height>`. Our description now looks like this:
+```
+The <hot> desert that spans most of the planet has <height> sand dunes.
+```
+Some examples of descriptions we can get:
+```
+The warm desert that spans most of the planet has short sand dunes.
+The hot desert that spans most of the planet has towering sand dunes.
+The scorched desert that spans most of the planet has tall sand dunes.
+```
+By using only 2 `word` replacements and a single description, we can potentially get up to 40 unique descriptions where before we only had 1. I hope you can see the potential for creating more unique descriptions in a lot less time.
 
 ### Example 3 - words within words
+You can have a `word` within a `word`. You can even have a `word` within a `word` within a `word` etc... If you use this creatively and effectively, the possibilities for descriptions are endless.
+
+For this example, let's take a look at the third description in our initial example.
+```
+Vast oceans cover the surface of this planet.
+```
+Let's change the terrain. 
+```
+<terrain> cover the surface of this planet.
+```
+
+This shows `terrain.txt`
+```
+<height> mountains
+<height> cliffs and deep ravines
+<oceans>
+```
+Here we have `oceans.txt`
+```
+deep oceans
+shallow seas
+dotted archipelagos
+```
+We might end up with:
+```
+towering mountains cover the surface of this planet.
+short cliffs and deep ravines cover the surface of this planet.
+dotted archipelagos cover the surface of this planet.
+shallow seas cover the surface of this planet.
+
+In the last 2 descriptions, the generator chose the line `<oceans>` which was then replaced with `dotted archipelagos` and `shallow seas`. This is an example of a word within a word.
 
 ## Word Properties
 # Planet Config
