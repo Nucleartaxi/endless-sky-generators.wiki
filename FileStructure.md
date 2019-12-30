@@ -32,13 +32,17 @@ The `config/description config/` folder contains both `description` and `word` f
 
 ## Planet Config
 
-The `config/planet config/` folder contains miscellaneous configs related to galaxy generation.
-- `config/planet config/commodities` contains the min and max values for each `commodity`. See the commodities section of the galaxy generator page for more information.
-- `config/planet config/fleets` contains fleet configs that are referenced in a `galaxy config`.
-- `config/planet config/landscape images` contains lists of landscape images that can be referenced in a `word's` `properties` file.
-- `config/planet config/planet sprites` contains `planet sprite lists` that can be referenced in a `word's` `properties` file or a `planet sprites config` file. This folder also contains the special `000 stars.txt` which has properties related to generating stars.
-- `config/planet config/planet sprites config` contains configs for which `planet sprite list` to use in which area of a system. You can control which planets spawn close to the star, in the habitable zone, outside it, etc. The `planet sprite config` file is referenced in a `galaxy config`.
-
+The `config/planet config/` folder contains miscellaneous and planet-related configs for galaxy generation.
+### Commodities
+`config/planet config/commodities` contains the min and max values for each `commodity`. See the commodities section of the galaxy generator page for more information.
+### Fleets
+`config/planet config/fleets` contains fleet configs that are referenced in a `galaxy config`.
+### Landscape Images
+`config/planet config/landscape images` contains lists of landscape images that can be referenced in a `word's` `properties` file.
+### Planet Sprites
+`config/planet config/planet sprites` contains `planet sprite lists` that can be referenced in a `word's` `properties` file or a `planet sprites config` file. This folder also contains the special `000 stars.txt` which has properties related to generating stars.
+### Planet Sprites Config
+`config/planet config/planet sprites config` contains configs for which `planet sprite list` to use in which area of a system. You can control which planets spawn close to the star, in the habitable zone, outside it, etc. The `planet sprite config` file is referenced in a `galaxy config`.
 
 # Names
 The `names/` folder contains `name lists` which can be referenced by `galaxy configs` for star names or planet names. 
