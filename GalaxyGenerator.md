@@ -196,8 +196,11 @@ towering mountains cover the surface of this planet.
 short cliffs and deep ravines cover the surface of this planet.
 dotted archipelagos cover the surface of this planet.
 shallow seas cover the surface of this planet.
+```
 
-In the last 2 descriptions, the generator chose the line `<oceans>` which was then replaced with `dotted archipelagos` and `shallow seas`. This is an example of a word within a word.
+In the last 2 descriptions, the generator chose the line `<oceans>` which was then replaced with `dotted archipelagos` and `shallow seas` respectively. This is an example of a word within a word.
+
+I look forward to seeing what you come up with!
 
 ## Word Properties
 # Planet Config
