@@ -167,7 +167,7 @@ The scorched desert that spans most of the planet has tall sand dunes.
 By using only 2 `word` replacements and a single description, we can potentially get up to 40 unique descriptions where before we only had 1. I hope you can see the potential for creating more unique descriptions in a lot less time.
 
 ### Example 3 - words within words
-You can have a `word` within a `word`. You can even have a `word` within a `word` within a `word` etc... If you use this creatively and effectively, the possibilities for descriptions are endless.
+You can have a `word` within a `word`. You can even have a `word` within a `word` within a `word` etc... If you use this creatively and effectively, the possibilities for descriptions are endless (pun intended).
 
 For this example, let's take a look at the third description in our initial example.
 ```
