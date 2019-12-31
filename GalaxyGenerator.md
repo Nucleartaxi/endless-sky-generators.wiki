@@ -254,8 +254,6 @@ Clothing.txt
 320, 380
 380, 440
 ```
-
-
 I have included all the in-game commodities so unless you are doing something fancy and adding new commodities, you shouldn't have to add or change the names of the files. However, you can change the min and max values for each commodity to get the commodity prices you want for your galaxy as the default ones are just placeholders.
 
 ## Fleets
@@ -266,8 +264,28 @@ The file has the following format:
 fleet name, min frequency, max frequency
 ```
 Where `fleet name` is the name of the fleet (without quotes), and `min frequency` and `max frequency` are the min and max frequency of this fleet in game. Lower numbers translate to more frequent fleets in game.
-## Landscape Images
-## Planet Sprites
+
+## Landscape Images and Planet Sprites
+### Landscape Images
+The `config/planet config/landscape images` folder contains lists of landscape images.
+
+For example:
+```
+beach1
+beach2
+etc
+```
+
+### Planet Sprites
+The `config/planet config/planet sprites` folder contains lists of planet sprites.
+
+For example:
+```
+cloud0
+cloud1
+etc
+```
+
 ### Stars
 Data for stars is stored in `000 stars.txt`. In the file, it contains a list of sprites and their habitable zones in the following format:
 ```
@@ -284,4 +302,24 @@ You can have as many stars in here as you want, including custom sprites (provid
 
 
 ## Planet Sprites Config
-Habitable Zone
+The `config/planet config/planet sprites config/` folder contains planet sprite configs. A planet sprites config file controls which planet sprite list to use for what habitable zone range. The planet sprites config file is referenced by `planet_sprites_config_file` in a galaxy config.
+
+These configs adhere to the following format:
+```
+planet sprite list, min habitable zone, max habitable zone
+```
+For example:
+```
+lava, 0, .2
+rock, .2, 1.5
+dust, .5, 1
+desert, .5, 1
+ice, 1.5, 2
+gas, 2, 100
+```
+This means that lava planets would spawn very close to the star, rocky planets after lava planets to about half way to the outer edge of the habitable zone, dust and desert planets in the inner habitable zone, icy planets in the outer habitable zone, and gas giants in the outer solar system.
+
+You can have as many lines and planet lists as you want, but just make sure you won't have a gap in numbers (ex. `0, .2` then `.3, 1` as planets at `.25` would not be assigned a sprite and would break)
+
+### Habitable Zone
+The habitable zone of a star is defined in `000 stars.txt`. The inner edge of the habitable zone is `.5`, the center is `1`, and the outer edge is `2`. 
