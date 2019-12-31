@@ -323,3 +323,6 @@ You can have as many lines and planet lists as you want, but just make sure you 
 
 ### Habitable Zone
 The habitable zone of a star is defined in `000 stars.txt`. The inner edge of the habitable zone is `.5`, the center is `1`, and the outer edge is `2`. 
+
+# Closing Thoughts
+Thank you for taking the time to read this guide! I hope you find it helpful! If you have any questions, feel free to ping me @Nucleartaxi in the content-creating channel on the Endless Sky Discord.
