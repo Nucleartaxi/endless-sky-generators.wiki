@@ -203,9 +203,7 @@ In the last 2 descriptions, the generator chose the line `<oceans>` which was th
 I look forward to seeing what you come up with!
 
 ## Word Properties
-A `word` can have specific properties, such as planet sprites, attached to it when it is used. For example, you could make a planet that has an ocean description match up with a random ocean planet sprite. **Every planet must have at least a sprite list and a landscape list attached to it**. If a planet doesn't have a planet sprite or landscape sprite, it won't work. To make this easy, there is a blank word called `<default>` which contains a sprite list and landscape list as a fallback in case your other words don't have sprites attached. To use this, just stick `<default>` somewhere in your description and everything will work just fine. 
-
-If you want to add a property without adding any text to your description, just create an empty word with a properties file and reference the `<word>` in your description. This is how I did the `<default>` word.
+A `word` can have specific properties, such as planet sprites, attached to it when it is used. For example, you could make a planet that has an ocean description match up with a random ocean planet sprite. 
 
 To create a `word properties` file to match up with a word, take the name of the word (ex `oceans`) and add `_properties` to the end of it (ex `oceans_properties`). The `_` underscore is required. 
 
@@ -214,6 +212,12 @@ The `words/` folder would look like this:
 oceans.txt
 oceans_properties.txt
 ```
+
+**Every planet must have at least a sprite list and a landscape list attached to it**. If a planet doesn't have a planet sprite or landscape sprite, it won't work. To make this easy, there is a blank word called `<default>` which contains a sprite list and landscape list as a fallback in case your other words don't have sprites attached. To use this, just stick `<default>` somewhere in your description and everything will work just fine. 
+
+If you want to add a property without adding any text to your description, just create an empty word with a properties file and reference the `<word>` in your description. This is how I did the `<default>` word.
+
+
 ### List of Word Properties
 - `sprite_list` - `string` name of planet sprite list located in `config/planet config/planet sprites/`. Sprite lists from multiple `words` are additive - for example, if your planet description has both an ocean planet list and a forest planet list added from the word properties, the generator will select a random planet from either of the lists. Additive.
 - `landscape_list` - `string` name of landscape list located in `config/planet config/landscape images/`. Additive.
