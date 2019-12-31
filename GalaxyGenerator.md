@@ -233,6 +233,55 @@ If you want to add a property without adding any text to your description, just 
 
 
 # Planet Config
+The planet config folder contains configuration related to planets, commodities, and fleets.
 ## Commodities
+The `config/planet config/commodities/` folder contains a list of commodities to add to the galaxy based on system level. The file name is the name of the commodity **exactly** as it appears in game (commodities are Capitalized in game). Each file contains 5 lines, 1 for each system level. Each line contains a comma separated list of the `min` and `max` values for each commodity at this level.
+
+Commodity Name.txt
+```
+min, max at level 1
+min, max at level 2
+min, max at level 3
+min, max at level 4
+min, max at level 5
+```
+
+Clothing.txt
+```
+140, 200
+200, 260
+260, 320
+320, 380
+380, 440
+```
+
+
+I have included all the in-game commodities so unless you are doing something fancy and adding new commodities, you shouldn't have to add or change the names of the files. However, you can change the min and max values for each commodity to get the commodity prices you want for your galaxy as the default ones are just placeholders.
+
+## Fleets
+The `config/planet config/fleets/` folder contains fleet files referenced in a galaxy config (under `level_x_fleets`). A fleets file can be named whatever you want, but keep it descriptive. When a fleets file is referenced, a random number of lines are selected by `level_x_fleets`. 
+
+The file has the following format:
+```
+fleet name, min frequency, max frequency
+```
+Where `fleet name` is the name of the fleet (without quotes), and `min frequency` and `max frequency` are the min and max frequency of this fleet in game. Lower numbers translate to more frequent fleets in game.
+## Landscape Images
+## Planet Sprites
+### Stars
+Data for stars is stored in `000 stars.txt`. In the file, it contains a list of sprites and their habitable zones in the following format:
+```
+sprite, habitable zone
+```
+For example:
+```
+a0, 5000
+k5, 425
+m4, 230
+```
+You can have as many stars in here as you want, including custom sprites (provided you add them to the proper images folder for your plugin). If you want some stars to have a higher probability than others, copy paste them more times so they take up more lines and therefore have a greater chance of being selected.
+
+
+
 ## Planet Sprites Config
 Habitable Zone
