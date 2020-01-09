@@ -324,5 +324,8 @@ You can have as many lines and planet lists as you want, but just make sure you 
 ### Habitable Zone
 The habitable zone of a star is defined in `000 stars.txt`. The inner edge of the habitable zone is `.5`, the center is `1`, and the outer edge is `2`. 
 
+# Finishing up
+Once you are finished configuring everything, head back to the root folder and run `generate galaxy.py`. Your finished galaxy will be outputted to the `output/` folder. 
+
 # Closing Thoughts
 Thank you for taking the time to read this guide! I hope you find it helpful! If you have any questions, feel free to ping me @Nucleartaxi in the content-creating channel on the Endless Sky Discord.
